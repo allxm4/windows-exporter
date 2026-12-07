@@ -5,10 +5,10 @@ $toolsDir    = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $version     = $env:ChocolateyPackageVersion
 
 # Updated by update.ps1
-$url64         = 'https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-amd64.msi'
-$checksum64    = '8e1ade6a2fbcdeb4774c300b598667cd7888246be8fcc4b586d11b3680433981'
-$urlArm64      = 'https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.1/windows_exporter-0.32.1-arm64.msi'
-$checksumArm64 = 'fb5fe27adee598d38015b7e5d619da75a805114c58af5946cdcc7151b5ff0e09'
+$url64         = 'https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.msi'
+$checksum64    = '03978be4ba62fcc3577e8c30e7dedc6f97fdae0dc2d65cd09aba5b1db8b26719'
+$urlArm64      = 'https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-arm64.msi'
+$checksumArm64 = '7e1de639ffb23023c7a5b03c2f4f7d35ae16d2befd1890786f8bb7d7a05dd16b'
 
 if ($env:chocolateyForceX86 -eq 'true') {
   throw 'windows_exporter is not available for 32-bit (x86). Install it without --x86.'
